@@ -31,22 +31,22 @@ data class Engineer(
 
 [![What I Work On](https://readme-typing-svg.herokuapp.com?font=VT323&size=40&color=00F737&center=true&vCenter=true&width=1000&lines=What_I_Work_On)](https://git.io/typing-svg)
 
-- 📴 **Offline-first Android:** two-way real-time sync (PowerSync) and fully encrypted local storage (SQLCipher)
-- 🎥 **Real-time:** low-latency audio and video with LiveKit and Jetpack Compose
-- 🗺️ **Location:** a self-hosted maps, routing and geocoding stack (MapLibre, Valhalla, Photon), and BLE-based 3D indoor navigation
-- 🔄 **Modernisation:** Java → Kotlin and XML → Compose migrations in multi-app codebases
-- ⚙️ **Backend & delivery:** Node.js, PostgreSQL and MongoDB REST APIs; CI/CD with GitHub Actions, Fastlane and Firebase App Distribution
+-  **Offline-first Android:** two-way real-time sync (PowerSync) and fully encrypted local storage (SQLCipher)
+-  **Real-time:** low-latency audio and video with LiveKit and Jetpack Compose
+-  **Location:** a self-hosted maps, routing and geocoding stack (MapLibre, Valhalla, Photon), and BLE-based 3D indoor navigation
+-  **Modernisation:** Java → Kotlin and XML → Compose migrations in multi-app codebases
+-  **Backend & delivery:** Node.js, PostgreSQL and MongoDB REST APIs; CI/CD with GitHub Actions, Fastlane and Firebase App Distribution
 
 [![Featured Apps](https://readme-typing-svg.herokuapp.com?font=VT323&size=40&color=00F737&center=true&vCenter=true&width=1000&lines=Featured_Apps)](https://git.io/typing-svg)
 
 | App | What it is | Links |
 | --- | --- | --- |
-| 🍳 **Easy Kitchen** | Recipe discovery and cooking assistant: pantry matching and an AI chef. Kotlin, Compose, Ktor, Room, Gemini API | [Code](https://github.com/KvRae/Easy-Kitchen-Compose) · [Website](https://kvrae.github.io/EasyKitchenWebsite/) · [AppGallery](https://appgallery.huawei.com/#/app/C116762135) |
-| 🔵 **BeadsLeads** | Casual two-player strategy board game. Unity, C#, PlayFab | [Code](https://github.com/KvRae/Beads-Leads) · [itch.io](https://kvrae.itch.io/beads-leads) · [AppGallery](https://appgallery.huawei.com/#/app/C107602151) |
-| 🧭 **MINE** | Indoor navigation SDK for venue apps (BLE, 3D maps), built for iot squared | [Docs](https://kvrae.github.io/MINE-Docs/) |
-| 🍽️ **Slikoo** | Home-dining marketplace connecting home cooks with guests, built for Slikoo | [Google Play](https://play.google.com/store/apps/details?id=com.slikoo.slikoo&hl=en) |
-| 🛡️ **Ainan Salsabila** | Family content-protection app, built for Mafaza | [Website](https://aynaa.org/) |
-| 📦 **kanos** | Kotlin plugin that optimizes your project's size | [Code](https://github.com/KvRae/kanos) |
+|  **Easy Kitchen** | Recipe discovery and cooking assistant: pantry matching and an AI chef. Kotlin, Compose, Ktor, Room, Gemini API | [Code](https://github.com/KvRae/Easy-Kitchen-Compose) · [Website](https://kvrae.github.io/EasyKitchenWebsite/) · [AppGallery](https://appgallery.huawei.com/#/app/C116762135) |
+|  **BeadsLeads** | Casual two-player strategy board game. Unity, C#, PlayFab | [Code](https://github.com/KvRae/Beads-Leads) · [itch.io](https://kvrae.itch.io/beads-leads) · [AppGallery](https://appgallery.huawei.com/#/app/C107602151) |
+|  **MINE** | Indoor navigation SDK for venue apps (BLE, 3D maps), built for iot squared | [Docs](https://kvrae.github.io/MINE-Docs/) |
+|  **Slikoo** | Home-dining marketplace connecting home cooks with guests, built for Slikoo | [Google Play](https://play.google.com/store/apps/details?id=com.slikoo.slikoo&hl=en) |
+|  **Ainan Salsabila** | Family content-protection app, built for Mafaza | [Website](https://aynaa.org/) |
+|  **kanos** | Kotlin plugin that optimizes your project's size | [Code](https://github.com/KvRae/kanos) |
 
 > 🎮 Try them live: my [portfolio](https://kvrae.tech) is an IDE with an emulator that runs web builds of these apps.
 
