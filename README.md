@@ -42,7 +42,7 @@ data class Engineer(
 | App | What it is | Links |
 | --- | --- | --- |
 |  **Easy Kitchen** | Recipe discovery and cooking assistant: pantry matching and an AI chef. Kotlin, Compose, Ktor, Room, Gemini API | [Code](https://github.com/KvRae/Easy-Kitchen-Compose) · [Website](https://kvrae.github.io/EasyKitchenWebsite/) · [AppGallery](https://appgallery.huawei.com/#/app/C116762135) |
-|  **BeadsLeads** | Casual two-player strategy board game. Unity, C#, PlayFab | [Code](https://github.com/KvRae/Beads-Leads) · [itch.io](https://kvrae.itch.io/beads-leads) · [AppGallery](https://appgallery.huawei.com/#/app/C107602151) |
+|  **BeadsLeads** | Casual two-player strategy board game. Unity, C#, PlayFab | [Code](https://github.com/KvRae/Beads-Leads) · [itch.io](https://kvrae.itch.io/beads-leads) · [AppGallery](https://appgallery.huawei.com/#/app/C120296817) |
 |  **MINE** | Indoor navigation SDK for venue apps (BLE, 3D maps), built for iot squared | [Docs](https://kvrae.github.io/MINE-Docs/) |
 |  **Slikoo** | Home-dining marketplace connecting home cooks with guests, built for Slikoo | [Google Play](https://play.google.com/store/apps/details?id=com.slikoo.slikoo&hl=en) |
 |  **Ainan Salsabila** | Family content-protection app, built for Mafaza | [Website](https://aynaa.org/) |
