@@ -20,7 +20,7 @@ data class Engineer(
     val name: String = "Karam Mannai",
     val alias: String = "KvRae",
     val basedIn: String = "Tunis, Tunisia 🇹🇳",
-    val experience: String = "5+ years, teams in Tunisia, France, the US and Canada",
+    val experience: String = "3+ years, teams in Tunisia, France, the US and Canada",
     val focus: List<String> = listOf("Offline-first", "Real-time", "Secure mobile apps"),
     val currently: String = "Software Engineer (Android/Backend) @ MICLA Engineering & Design",
     val learning: String = "Kotlin Multiplatform",
