@@ -46,7 +46,7 @@ data class Engineer(
 |  **MINE** | Indoor navigation SDK for venue apps (BLE, 3D maps), built for iot squared | [Docs](https://kvrae.github.io/MINE-Docs/) |
 |  **Slikoo** | Home-dining marketplace connecting home cooks with guests, built for Slikoo | [Google Play](https://play.google.com/store/apps/details?id=com.slikoo.slikoo&hl=en) |
 |  **Ainan Salsabila** | Family content-protection app, built for Mafaza | [Website](https://aynaa.org/) |
-|  **kanos** | Kotlin plugin that optimizes your project's size | [Code](https://github.com/KvRae/kanos) |
+|  **Hisn Al-Basar** (حصن البصر) | Privacy-first app that keeps inappropriate images off the screen, checked on the phone with no internet permission. Kotlin, Compose, LiteRT | [Code](https://github.com/KvRae/Hisn-Al-Basar-Project) · [Website](https://kvrae.tech/hisn-al-basar-website/en/) · [APK](https://github.com/KvRae/hisn-al-basar-website/releases/latest/download/Hisn-Al-Basar.apk) |
 
 > 🎮 Try them live: my [portfolio](https://kvrae.tech) is an IDE with an emulator that runs web builds of these apps.
 
